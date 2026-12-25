@@ -1,0 +1,59 @@
+# SaaS & AI Payment Stack Benchmark (2026)
+
+Verified **December 2026** adoption dataset (CSV) from **31,652** confirmed commercial products (`31,293` software products, `30,279` new-cohort products) paired with official 2026 fee schedules and a zero-dependency Python fee calculator comparing **Stripe** and major **Merchant of Record (MoR)** platforms.
+
+- **Interactive 2026 SaaS pricing benchmark & sample CSV:** https://audit.windtask.com/pricing-data
+- **Free 10-point SaaS landing page teardown:** https://audit.windtask.com/
+- **Free LLM API credits & low-cost VPS comparison:** https://credits.windsail.link/
+
+## Detected Payment Provider Adoption (December 2026)
+
+Counts come from verified public checkout and pricing signals across confirmed commercial products (a product may expose multiple payment options).
+
+| Provider | All Products | Software Products | New Cohort | 2026 Note |
+| :--- | ---: | ---: | ---: | :--- |
+| Stripe | 1,645 | 1,624 | 1,590 | Standard processor; separate tax/MoR add-ons |
+| Paddle | 184 | 184 | 177 | Established MoR for B2B SaaS |
+| Polar | 128 | 128 | 128 | Developer MoR (new-cohort favorite) |
+| PayPal | 105 | 103 | 96 | Wallet / secondary checkout option |
+| Lemon Squeezy | 97 | 96 | 95 | **Closed to new sign-ups Nov 16, 2026; shuts down Mar 31, 2027** |
+| Gumroad | 78 | 78 | 77 | Creator MoR |
+| Dodo Payments | 48 | 48 | 48 | MoR for indie SaaS & AI tools |
+| Razorpay | 29 | 28 | 26 | India-focused processor |
+| Chargebee | 23 | 20 | 17 | Billing layer on top of processors |
+| Creem | 23 | 23 | 23 | Flat-rate MoR (`3.9% + $0.40`) |
+| FastSpring | 18 | 18 | 17 | Enterprise / desktop software MoR |
+
+## 2026 Fee Schedule Snapshot (USD)
+
+| Provider | Type | Monthly Fee | Base Rate | Non-US Card | Subscription | Status |
+| :--- | :--- | ---: | :--- | ---: | ---: | :--- |
+| [Stripe (Standard US)](https://stripe.com/pricing) | Processor | `$0` | `2.9% + $0.30` | `+1.5%` | `0%` | Active |
+| [Creem](https://www.creem.io/pricing) | MoR | `$0` | `3.9% + $0.40` | `0%` | `0%` | Active |
+| [Dodo Payments](https://dodopayments.com/pricing) | MoR | `$0` | `4.0% + $0.40` | `+1.5%` | `+0.5%` | Active |
+| [Polar (Starter)](https://polar.sh/pricing) | MoR | `$0` | `5.0% + $0.50` | `+1.5%` | `0%` | Active |
+| [Polar (Pro)](https://polar.sh/pricing) | MoR | `$20` | `3.8% + $0.40` | `+1.5%` | `0%` | Active |
+| [Paddle](https://www.paddle.com/pricing) | MoR | `$0` | `5.0% + $0.50` | `0%` | `0%` | Active |
+| [Gumroad (Direct)](https://gumroad.com/pricing) | MoR | `$0` | `10% + $0.50` + processing (~`12.9% + $0.80`) | `0%` | `0%` | Active |
+| [Lemon Squeezy](https://www.lemonsqueezy.com/pricing) | MoR | `$0` | `5.0% + $0.50` | `+1.5%` | `+0.5%` | Sunsetting |
+
+*Always verify payout, refund, dispute, and FX conversion fees directly on each vendor's official pricing page before switching billing providers.*
+
+## Quick CLI Usage (Python 3, Zero Dependencies)
+
+```bash
+# Default: $29 x 100 orders/mo, 50% international cards, one-time
+python3 scripts/compare_fees.py
+
+# Recurring SaaS subscription at $49/mo x 60 customers, 70% international
+python3 scripts/compare_fees.py --price 49 --orders 60 --intl-share 0.7 --recurring
+
+# Include sunsetting Lemon Squeezy for migration comparison
+python3 scripts/compare_fees.py --price 29 --orders 100 --include-sunset
+```
+
+## License
+
+MIT — see `LICENSE`.
+
+*Tip: Benchmarking your own launch pricing? Explore the 31,000+ product percentiles and download the sample CSV at [TeardownDesk Pricing Data](https://audit.windtask.com/pricing-data).*
