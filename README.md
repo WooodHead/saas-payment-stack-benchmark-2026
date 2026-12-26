@@ -2,8 +2,9 @@
 
 Verified **December 2026** adoption dataset (CSV) from **31,652** confirmed commercial products (`31,293` software products, `30,279` new-cohort products) paired with official 2026 fee schedules and a zero-dependency Python fee calculator comparing **Stripe** and major **Merchant of Record (MoR)** platforms.
 
-- **Interactive 2026 SaaS pricing benchmark & sample CSV:** https://audit.windtask.com/pricing-data
-- **Free 10-point SaaS landing page teardown:** https://audit.windtask.com/
+- **Interactive web fee calculator (Stripe vs MoR):** https://audit.windtask.com/payment-fees
+- **Top 50 SaaS launch directories interactive filter:** https://audit.windtask.com/directories
+- **2026 SaaS pricing benchmark & $20 custom competitor pack:** https://audit.windtask.com/pricing-data
 - **Free LLM API credits & low-cost VPS comparison:** https://credits.windsail.link/
 
 ## Detected Payment Provider Adoption (December 2026)
