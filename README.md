@@ -53,6 +53,15 @@ python3 scripts/compare_fees.py --price 49 --orders 60 --intl-share 0.7 --recurr
 python3 scripts/compare_fees.py --price 29 --orders 100 --include-sunset
 ```
 
+## Companion SaaS Stack Calculators & Partner Benchmarks (2026)
+
+> **Disclosure:** Some links below contain affiliate/partner links via `scrapemath.windseed.app`, `affledger.windseed.app`, and `windseed.app`. If you sign up or subscribe through them, we may earn a referral fee or commission at no extra cost to you.
+
+- **Virtual Data Room Calculator (Papermark — 20% off 3 mo vs FuseBase vs Notion):** [scrapemath.windseed.app/dataroom-math](https://scrapemath.windseed.app/dataroom-math)
+- **Client Portal Cost Calculator (FuseBase vs Notion vs Softr):** [scrapemath.windseed.app/portal-math](https://scrapemath.windseed.app/portal-math)
+- **Form Builder Cost Calculator (MakeForms vs Typeform vs Jotform):** [scrapemath.windseed.app/form-math](https://scrapemath.windseed.app/form-math)
+- **SaaS Affiliate Directory (157 programs, 61 comparisons):** [affledger.windseed.app](https://affledger.windseed.app)
+
 ## License
 
 MIT — see `LICENSE`.
