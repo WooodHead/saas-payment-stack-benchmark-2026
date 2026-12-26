@@ -87,6 +87,8 @@ def main():
     print("-" * 92)
     print("Note: Processor (Stripe) excludes global VAT/sales tax filing and compliance costs.")
     print("Full 2026 SaaS pricing benchmark: https://audit.windtask.com/pricing-data")
+    print("Lemon Squeezy 2027 migration calculator: https://audit.windtask.com/lemon-squeezy-migration")
+    print("500 paid micro-SaaS pricing dataset ($9): https://windseed.app/niche-database")
 
 
 if __name__ == "__main__":

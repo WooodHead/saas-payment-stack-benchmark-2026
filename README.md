@@ -3,8 +3,10 @@
 Verified **December 2026** adoption dataset (CSV) from **31,652** confirmed commercial products (`31,293` software products, `30,279` new-cohort products) paired with official 2026 fee schedules and a zero-dependency Python fee calculator comparing **Stripe** and major **Merchant of Record (MoR)** platforms.
 
 - **Interactive web fee calculator (Stripe vs MoR):** https://audit.windtask.com/payment-fees
+- **Interactive Lemon Squeezy 2027 shutdown & migration calculator:** https://audit.windtask.com/lemon-squeezy-migration
 - **Top 50 SaaS launch directories interactive filter:** https://audit.windtask.com/directories
 - **2026 SaaS pricing benchmark & $20 custom competitor pack:** https://audit.windtask.com/pricing-data
+- **500 paid micro-SaaS pricing dataset ($9 instant CSV/JSON):** https://windseed.app/niche-database
 - **Free LLM API credits & low-cost VPS comparison:** https://credits.windsail.link/
 
 ## Detected Payment Provider Adoption (December 2026)
@@ -66,4 +68,4 @@ python3 scripts/compare_fees.py --price 29 --orders 100 --include-sunset
 
 MIT — see `LICENSE`.
 
-*Tip: Benchmarking your own launch pricing? Explore the 31,000+ product percentiles and download the sample CSV at [TeardownDesk Pricing Data](https://audit.windtask.com/pricing-data).*
+*Tip: Migrating off Lemon Squeezy before March 31, 2027? Use the interactive [Lemon Squeezy Migration Savings Calculator](https://audit.windtask.com/lemon-squeezy-migration), explore 31,000+ product percentiles at [TeardownDesk Pricing Data](https://audit.windtask.com/pricing-data), or download the [500 paid micro-SaaS dataset ($9)](https://windseed.app/niche-database).*
