@@ -69,3 +69,8 @@ python3 scripts/compare_fees.py --price 29 --orders 100 --include-sunset
 MIT — see `LICENSE`.
 
 *Tip: Migrating off Lemon Squeezy before March 31, 2027? Use the interactive [Lemon Squeezy Migration Savings Calculator](https://audit.windtask.com/lemon-squeezy-migration), explore 31,000+ product percentiles at [TeardownDesk Pricing Data](https://audit.windtask.com/pricing-data), or download the [500 paid micro-SaaS dataset ($9)](https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=saas_payment_stack_benchmark_2026).*
+
+## Live Data APIs & Remote MCP
+
+- **Remote MCP (free, no key)**: `https://mcp.windtask.com/mcp` ([docs](https://mcp.windtask.com/))
+- **Bulk Pay-Per-Event API (Apify Store)**: [SaaS Pricing & Traffic Database (31k+ Tools, $4/1K)](https://apify.com/windseed/saas-pricing-traffic-intelligence)
