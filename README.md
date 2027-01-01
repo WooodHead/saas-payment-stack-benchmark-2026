@@ -68,9 +68,17 @@ python3 scripts/compare_fees.py --price 29 --orders 100 --include-sunset
 
 MIT — see `LICENSE`.
 
-*Tip: Migrating off Lemon Squeezy before March 31, 2027? Use the interactive [Lemon Squeezy Migration Savings Calculator](https://audit.windtask.com/lemon-squeezy-migration), explore 31,000+ product percentiles at [TeardownDesk Pricing Data](https://audit.windtask.com/pricing-data), or download the [500 paid micro-SaaS dataset ($9)](https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=saas_payment_stack_benchmark_2026).*
+*Tip: Migrating off Lemon Squeezy before March 31, 2027? Use the interactive [Lemon Squeezy Migration Savings Calculator](https://audit.windtask.com/lemon-squeezy-migration), explore 31,000+ product percentiles at [TeardownDesk Pricing Data](https://audit.windtask.com/pricing-data), or download the [500 paid micro-SaaS dataset ($9)](https://windseed.app/niche-database?from=saas-payment-benchmark).*
 
 ## Live Data APIs & Remote MCP
 
+- **MarketScope Remote MCP (10 free calls/day, no key)**: `claude mcp add --transport http marketscope https://marketscope.windseed.app/mcp` — query 31.6k commercial SaaS pricing pages, 259k digital products & app stores ([docs & $19 credit pack / $19/mo](https://marketscope.windseed.app/#pricing))
 - **Remote MCP (free, no key)**: `https://mcp.windtask.com/mcp` ([docs](https://mcp.windtask.com/))
-- **Bulk Pay-Per-Event API (Apify Store)**: [SaaS Pricing & Traffic Database (31k+ Tools, $4/1K)](https://apify.com/windseed/saas-pricing-traffic-intelligence)
+- **Bulk Pay-Per-Event API (Apify Store)**: [SaaS Pricing & Traffic Database (31k+ Tools, $4/1K)](https://apify.com/windseed/saas-pricing-traffic-intelligence) · [Digital Products Marketplace Intel ($2/1K)](https://apify.com/windseed/digital-products-marketplace-intel)
+- **Instant Audit Pack (Dodo Payments)**: [Free SPF/DKIM/DMARC Check + 165-Check SEO & Email Audit Pack ($29)](https://audit.windtask.com/email-deliverability)
+
+> **Partner Disclosure:** Links below use tracked referral redirects on `windseed.app/go/`. We may earn a commission if you upgrade, at no extra cost to you.
+
+- [Cal.com — 20% off first year](https://windseed.app/go/cal?from=saas-payment-benchmark&surface=github&placement=readme) — book custom enterprise pricing calls and onboarding walkthroughs.
+- [Mailcoach — Pay per email sent](https://windseed.app/go/mailcoach?from=saas-payment-benchmark&surface=github&placement=readme) — send payment receipts, renewal reminders, and billing notices via AWS SES or hosted delivery.
+- [Flare — 10-day free trial](https://windseed.app/go/flare?from=saas-payment-benchmark&surface=github&placement=readme) — catch payment webhook failures and checkout errors in real time.
