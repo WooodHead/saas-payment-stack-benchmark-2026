@@ -72,7 +72,7 @@ MIT — see `LICENSE`.
 
 ## Live Data APIs & Remote MCP
 
-- **MarketScope Remote MCP (10 free calls/day, no key)**: `claude mcp add --transport http marketscope https://marketscope.windseed.app/mcp` — query 31.6k commercial SaaS pricing pages, 259k digital products & app stores ([docs & $19 credit pack / $19/mo](https://marketscope.windseed.app/#pricing))
+- **MarketScope Remote MCP (2 free calls/day, no key)**: `claude mcp add --transport http marketscope https://marketscope.windseed.app/mcp` — query 31.6k commercial SaaS pricing pages, 475k+ digital products (52 stores) & app stores ([docs & $19 credit pack / $19/mo](https://marketscope.windseed.app/#pricing))
 - **Remote MCP (free, no key)**: `https://mcp.windtask.com/mcp` ([docs](https://mcp.windtask.com/))
 - **Bulk Pay-Per-Event API (Apify Store)**: [SaaS Pricing & Traffic Database (31k+ Tools, $4/1K)](https://apify.com/windseed/saas-pricing-traffic-intelligence) · [Digital Products Marketplace Intel ($2/1K)](https://apify.com/windseed/digital-products-marketplace-intel)
 - **Instant Audit Pack (Dodo Payments)**: [Free SPF/DKIM/DMARC Check + 165-Check SEO & Email Audit Pack ($29)](https://audit.windtask.com/email-deliverability)
